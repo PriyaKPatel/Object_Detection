@@ -1,0 +1,11 @@
+Best Performing Models
+
+This study evaluated 4 architectures for firearm detection:
+- VGG16
+- YOLOv5s
+- YOLOv7
+- YOLOv8
+
+Pre-trained weights: https://drive.google.com/drive/folders/1o37wWBGuH7HGw9sc2HK1VMCc3maSKQuM?usp=sharing
+
+Place downloaded weights in a local 'models/' directory for inference.
